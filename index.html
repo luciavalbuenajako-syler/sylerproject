@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Syler Strap Project | London Streetwear</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-logo-container" style="display: flex; align-items: center; gap: 10px;">
+            <img src="img/sylerlogo.png" alt="Logo SYLER" style="height: 30px; width: auto;"> 
+            <div class="logo">SYLER<span>STRAP</span>PROJECT</div>
+        </div>
+        <nav>
+            <ul class="main-nav">
+                <li><a href="#">HOME</a></li>
+                <li class="dropdown">
+                    <a href="#productes" class="dropbtn">PRODUCTES</a>
+                    <ul class="dropdown-content">
+                        <li><a href="#productes">Camisetes</a></li>
+                        <li><a href="#pantalons">Pantalons</a></li>
+                        <li><a href="#accesoris">Accesoris</a></li>
+                    </ul>
+                </li>
+                <li><a href="#marca">LA MARCA</a></li>
+                <li><a href="#contacte">CONTACTE</a></li>
+            </ul>
+        </nav>
+        <div class="header-icons">
+            <a href="javascript:void(0)" onclick="openLogin()">CUENTA</a>
+            <a href="javascript:void(0)" onclick="toggleCart()">CARRITO (<span id="cart-count">0</span>)</a>
+        </div>
+    </header>
+
+    <section class="hero-slider">
+        <div class="slider-container">
+            <div class="slide active"><img src="img/sesionchandal.png" alt="1"></div>
+            <div class="slide"><img src="img/sesionbambas.png" alt="2"></div>
+            <div class="slide"><img src="img/sesionCANDEM.png" alt="3"></div>
+            <div class="slide"><img src="img/sesionCHICA.png" alt="4"></div>
+            <div class="slide"><img src="img/sesionCHICO.png" alt="5"></div>
+            <div class="slide"><img src="img/sesiongorros.png" alt="6"></div>
+        </div>
+        <div class="hero-content">
+            <h1 style="font-family: 'Georgia', serif; font-style: italic;">London, UK</h1>
+            <p>Experimental design collective.</p>
+        </div>
+    </section>
+
+    <section id="productes" class="section-container">
+        <h2 class="section-title">CAMISETES</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img id="img-c1" src="img/camisetaV1.png">
+                <h3>London Essential Tee</h3>
+                <p class="price">25,00€</p>
+                <div class="colors">
+                    <button onclick="changeColor('img-c1', 'img/camisetaN1.png')">Negre</button>
+                    <button onclick="changeColor('img-c1', 'img/camisetaB1.png')">Blanc</button>
+                    <button onclick="changeColor('img-c1', 'img/camisetaV1.png')">Verd</button>
+                </div>
+                <select class="talla-select">
+                    <option>XS</option><option>S</option><option>M</option><option>L</option><option>XL</option><option>XXL</option>
+                </select>
+                <button class="btn-add-cart" onclick="addToCart('London Tee', 25)">AFEGIR AL CARRITO</button>
+            </div>
+            
+            <div class="product-card">
+                <img id="img-c2" src="img/camisetaR.png">
+                <h3>Syler Graphic Tee</h3>
+                <p class="price">28,00€</p>
+                <div class="colors">
+                    <button onclick="changeColor('img-c2', 'img/camisetaV.png')">Verd</button>
+                    <button onclick="changeColor('img-c2', 'img/camisetaA.png')">Blau</button>
+                    <button onclick="changeColor('img-c2', 'img/camisetaR.png')">Vermell</button>
+                </div>
+                <select class="talla-select"><option>XS</option><option>S</option><option>M</option><option>L</option><option>XL</option><option>XXL</option></select>
+                <button class="btn-add-cart" onclick="addToCart('Graphic Tee', 28)">AFEGIR AL CARRITO</button>
+            </div>
+
+            <div class="product-card">
+                <img id="img-t1" src="img/topB.jpeg">
+                <h3>Crop Experimental Top</h3>
+                <p class="price">22,00€</p>
+                <div class="colors">
+                    <button onclick="changeColor('img-t1', 'img/topB.jpeg')">Blanc</button>
+                    <button onclick="changeColor('img-t1', 'img/topG.png')">Gris</button>
+                    <button onclick="changeColor('img-t1', 'img/topR.png')">Vermell</button>
+                </div>
+                <select class="talla-select"><option>XS</option><option>S</option><option>M</option><option>L</option></select>
+                <button class="btn-add-cart" onclick="addToCart('Crop Top', 22)">AFEGIR AL CARRITO</button>
+            </div>
+
+            <div class="product-card">
+                <img id="img-ch1" src="img/chandalGC.jpg">
+                <h3>Strap Bomber Jacket</h3>
+                <p class="price">65,00€</p>
+                <div class="colors">
+                    <button onclick="changeColor('img-ch1', 'img/chandalNC.png')">Negre</button>
+                    <button onclick="changeColor('img-ch1', 'img/chandalGC.jpg')">Gris</button>
+                </div>
+                <select class="talla-select"><option>S</option><option>M</option><option>L</option><option>XL</option><option>XXL</option></select>
+                <button class="btn-add-cart" onclick="addToCart('Bomber', 65)">AFEGIR AL CARRITO</button>
+            </div>
+
+            <div class="product-card">
+                <img src="img/camisaNE.png">
+                <h3>Syler Oxford Shirt</h3>
+                <p class="price">45,00€</p>
+                <select class="talla-select"><option>S</option><option>M</option><option>L</option><option>XL</option></select>
+                <button class="btn-add-cart" onclick="addToCart('Camisa Negra', 45)">AFEGIR AL CARRITO</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="pantalons" class="section-container">
+        <h2 class="section-title">PANTALONS</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img id="img-p1" src="img/chandalGP.png">
+                <h3>Syler Active Joggers</h3>
+                <p class="price">45,00€</p>
+                <div class="colors">
+                    <button onclick="changeColor('img-p1', 'img/chandalNP.png')">Negre</button>
+                    <button onclick="changeColor('img-p1', 'img/chandalGP.png')">Gris</button>
+                </div>
+                <select class="talla-select">
+                    <option>32 (XSS)</option>
+                    <option>34 (XS)</option>
+                    <option>36 (S)</option>
+                    <option>38 (S)</option>
+                    <option>40 (M)</option>
+                    <option>42 (M)</option> <option>44 (L)</option>
+                    <option>46 (XXL)</option>
+                </select>
+                <button class="btn-add-cart" onclick="addToCart('Joggers', 45)">AFEGIR AL CARRITO</button>
+            </div>
+
+            <div class="product-card">
+                <img id="img-p2" src="img/pantalonTA.png">
+                <h3>Experimental Denim V1</h3>
+                <p class="price">59,99€</p>
+                <div class="colors">
+                    <button onclick="changeColor('img-p2', 'img/pantalonTA.png')">Blau</button>
+                    <button onclick="changeColor('img-p2', 'img/pantalonTN.png')">Negre</button>
+                    <button onclick="changeColor('img-p2', 'img/pantalonTG.png')">Gris</button>
+                </div>
+                <select class="talla-select">
+                    <option>32 (XSS)</option><option>34 (XS)</option><option>36 (S)</option><option>38 (S)</option>
+                    <option>40 (M)</option><option>42 (M)</option><option>44 (L)</option><option>46 (XXL)</option>
+                </select>
+                <button class="btn-add-cart" onclick="addToCart('Jeans', 59.99)">AFEGIR AL CARRITO</button>
+            </div>
+
+            <div class="product-card">
+                <img src="img/pantalonN.png">
+                <h3>London Smart Denim</h3>
+                <p class="price">65,00€</p>
+                <p style="font-size: 12px; color: #666; margin-bottom: 10px;">Teixit premium negre</p>
+                <select class="talla-select">
+                    <option>32 (XSS)</option><option>34 (XS)</option><option>36 (S)</option><option>38 (S)</option>
+                    <option>40 (M)</option><option>42 (M)</option><option>44 (L)</option><option>46 (XXL)</option>
+                </select>
+                <button class="btn-add-cart" onclick="addToCart('Smart Denim', 65)">AFEGIR AL CARRITO</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="accesoris" class="section-container">
+        <h2 class="section-title">ACCESORIS</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img id="img-b1" src="img/bambasblancas.png">
+                <h3>Street Sneaker V1</h3>
+                <p class="price">85,00€</p>
+                <div class="colors">
+                    <button onclick="changeColor('img-b1', 'img/bambasblancas.png')">Blanc</button>
+                    <button onclick="changeColor('img-b1', 'img/bambasnegras.png')">Negre</button>
+                    <button onclick="changeColor('img-b1', 'img/bambasrojas.png')">Vermell</button>
+                </div>
+                <select class="talla-select">
+                    <option>34</option><option>35</option><option>36</option><option>37</option><option>38</option><option>39</option>
+                    <option>40</option><option>41</option><option>42</option><option>43</option><option>44</option><option>45</option>
+                    <option>46</option><option>47</option><option>48</option>
+                </select>
+                <button class="btn-add-cart" onclick="addToCart('Sneakers', 85)">AFEGIR AL CARRITO</button>
+            </div>
+
+            <div class="product-card">
+                <img id="img-acc-gorro" src="img/gorroazul.png" alt="Gorro">
+                <h3>Syler Beanie</h3>
+                <p class="price">18,00€</p>
+                <div class="colors">
+                    <button onclick="changeColor('img-acc-gorro', 'img/gorroazul.png')">Blau</button>
+                    <button onclick="changeColor('img-acc-gorro', 'img/gorrorojo.png')">Vermell</button>
+                    <button onclick="changeColor('img-acc-gorro', 'img/gorrogris.png')">Gris</button>
+                </div>
+                <select class="talla-select"><option>Talla Única</option></select>
+                <button class="btn-add-cart" onclick="addToCart('Beanie', 18)">AFEGIR AL CARRITO</button>
+            </div>
+
+            <div class="product-card">
+                <img id="img-acc-rinonera" src="img/riñoneraN.jpg" alt="Riñonera">
+                <h3>Tech Waist Bag</h3>
+                <p class="price">30,00€</p>
+                <div class="colors">
+                    <button onclick="changeColor('img-acc-rinonera', 'img/riñoneraN.jpg')">Negra</button>
+                    <button onclick="changeColor('img-acc-rinonera', 'img/riñoneraB.jpg')">Blanca</button>
+                </div>
+                <select class="talla-select"><option>Talla Única</option></select>
+                <button class="btn-add-cart" onclick="addToCart('Riñonera', 30)">AFEGIR AL CARRITO</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="marca" class="section-container" style="background:#f9f9f9; padding: 80px 50px;">
+        <h2 class="section-title">LA MARCA</h2>
+        <div style="max-width: 800px; margin: 0 auto; line-height: 1.8; text-align: center;">
+            <p><strong>SYLER STRAP PROJECT</strong> no és només roba, és un col·lectiu de disseny experimental nascut a Londres i arrelat a Barcelona. Ens inspirem en l'arquitectura brutalista i el caos urbà per crear peces que desafien el pas del temps.</p>
+            <p style="margin-top:20px;">Cada costura i cada teixit està pensat per a aquells que busquen una identitat pròpia enmig de la multitud.</p>
+        </div>
+    </section>
+
+    <section id="contacte" class="section-container" style="padding: 80px 50px;">
+        <h2 class="section-title">CONTACTE</h2>
+        <div style="max-width: 600px; margin: 0 auto;">
+            <form id="contact-form">
+                <input type="text" placeholder="Nom" style="width:100%; padding:12px; margin-bottom:15px; border:1px solid #000;">
+                <input type="email" placeholder="Email" style="width:100%; padding:12px; margin-bottom:15px; border:1px solid #000;">
+                <textarea placeholder="Missatge" rows="5" style="width:100%; padding:12px; margin-bottom:15px; border:1px solid #000; font-family: inherit;"></textarea>
+                <button type="submit" class="btn-add-cart">ENVIAR MISSATGE</button>
+            </form>
+            <div style="margin-top:40px; font-size:14px; text-align: center;">
+                <p>📍 London / Barcelona</p>
+                <p>✉️ info@sylerstrap.com</p>
+                <p>📸 @sylerstrapproject</p>
+            </div>
+        </div>
+    </section>
+
+    <footer style="padding: 40px; text-align: center; font-size: 10px; letter-spacing: 2px; border-top: 1px solid #eee; text-transform: uppercase;">
+        &copy; 2026 SYLER STRAP PROJECT. ALL RIGHTS RESERVED.
+    </footer>
+
+    <div id="login-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeLogin()">&times;</span>
+            
+            <div id="login-box">
+                <h2>LOGIN</h2>
+                <form id="login-form">
+                    <input type="text" placeholder="Usuari" required style="width:100%; padding:10px; margin:10px 0; border:1px solid #ddd;">
+                    <input type="email" placeholder="Email" required style="width:100%; padding:10px; margin:10px 0; border:1px solid #ddd;">
+                    <input type="password" placeholder="Contrasenya" required style="width:100%; padding:10px; margin:10px 0; border:1px solid #ddd;">
+                    <button type="submit" class="btn-add-cart">ENTRAR</button>
+                </form>
+                <p style="margin-top:20px; font-size:11px; text-align: center;">
+                    <a href="javascript:void(0)" onclick="showForm('register')" style="color:#888; text-decoration:none;">Crear un compte</a> | 
+                    <a href="javascript:void(0)" onclick="showForm('recover')" style="color:#888; text-decoration:none;">Has oblidat la contrasenya?</a>
+                </p>
+            </div>
+
+            <div id="register-box" style="display:none;">
+                <h2>REGISTRA'T</h2>
+                <form>
+                    <input type="text" placeholder="Nom complet" required style="width:100%; padding:10px; margin:10px 0; border:1px solid #ddd;">
+                    <input type="email" placeholder="Email" required style="width:100%; padding:10px; margin:10px 0; border:1px solid #ddd;">
+                    <input type="password" placeholder="Contrasenya" required style="width:100%; padding:10px; margin:10px 0; border:1px solid #ddd;">
+                    <button type="submit" class="btn-add-cart">CREAR COMPTE</button>
+                </form>
+                <p style="margin-top:20px; font-size:11px; text-align: center;"><a href="javascript:void(0)" onclick="showForm('login')" style="color:#888; text-decoration:none;">Tornar al Login</a></p>
+            </div>
+
+            <div id="recover-box" style="display:none;">
+                <h2>RECUPERAR</h2>
+                <form>
+                    <input type="email" placeholder="El teu Email" required style="width:100%; padding:10px; margin:10px 0; border:1px solid #ddd;">
+                    <button type="submit" class="btn-add-cart">ENVIAR</button>
+                </form>
+                <p style="margin-top:20px; font-size:11px; text-align: center;"><a href="javascript:void(0)" onclick="showForm('login')" style="color:#888; text-decoration:none;">Tornar al Login</a></p>
+            </div>
+        </div>
+    </div>
+
+    <div id="cart-panel" class="cart-sidebar">
+        <span class="close-btn" onclick="toggleCart()">&times;</span>
+        <h2>EL TEU CARRITO</h2>
+        <div id="cart-items-container"><p>El carrito està buit.</p></div>
+        <div class="cart-footer">
+            <p>Total: <span id="cart-total-price">0.00</span>€</p>
+            <button class="btn-add-cart">CHECKOUT</button>
+        </div>
+    </div>
+
+    <div id="cookie-banner" class="cookie-banner">
+        <p>Aquest lloc utilitza cookies. <button onclick="acceptCookies()">ACCEPTAR</button></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
